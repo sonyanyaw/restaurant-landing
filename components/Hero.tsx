@@ -27,10 +27,20 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 px-16 pb-24 max-w-[900px] max-md:px-6 max-md:pb-16">
+      <div
+        className="relative z-10 px-16 pb-24 max-w-[900px] max-md:px-6 max-md:pb-16"
+        style={{ textShadow: "0 1px 16px rgba(0,0,0,0.55)" }}
+      >
         <p
-          className="afu-1 text-[0.72rem] font-medium tracking-[0.22em] uppercase mb-5"
-          style={{ color: "var(--gold)" }}
+          className="afu-1 inline-flex text-[0.72rem] font-medium tracking-[0.22em] uppercase mb-5 px-3 py-[0.3rem]"
+          style={{
+            color: "var(--gold)",
+            background: "rgba(0,0,0,0.45)",
+            backdropFilter: "blur(8px)",
+            WebkitBackdropFilter: "blur(8px)",
+            border: "1px solid rgba(200,150,60,0.35)",
+            textShadow: "none",
+          }}
         >
           Est. 2018 · Forest District
         </p>
@@ -50,7 +60,7 @@ export default function Hero() {
             style={{
               fontStyle: "italic",
               fontWeight: 400,
-              color: "rgba(245,240,232,0.75)",
+              color: "var(--cream)",
             }}
           >
             dish tells
@@ -63,7 +73,7 @@ export default function Hero() {
           className="afu-3 text-[1.15rem] font-light max-w-[480px] leading-[1.7] mb-10"
           style={{
             fontFamily: "var(--font-cormorant)",
-            color: "rgba(245,240,232,0.8)",
+            color: "var(--cream)",
           }}
         >
           Modern European cuisine rooted in seasonal ingredients, crafted with

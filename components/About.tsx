@@ -91,7 +91,7 @@ export default function About() {
           dining as art.
         </h2>
         <p
-          className="text-[1.1rem] font-light leading-[1.9] mb-6"
+          className="text-[1.2rem] font-medium leading-[1.9] mb-6"
           style={{ fontFamily: "var(--font-cormorant)", color: "#4a3f35" }}
         >
           FORÊT was born from a belief that great dining is more than
@@ -100,7 +100,7 @@ export default function About() {
           Every plate is a conversation between chef, season, and guest.
         </p>
         <p
-          className="text-[1.1rem] font-light leading-[1.9]"
+          className="text-[1.2rem] font-medium leading-[1.9]"
           style={{ fontFamily: "var(--font-cormorant)", color: "#4a3f35" }}
         >
           Whether you join us for a weekday lunch or an intimate dinner,
