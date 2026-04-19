@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FORÊT — Restaurant Landing Page
+
+A production-ready restaurant/café landing page built with **Next.js 16**, **Tailwind CSS v4**, and **TypeScript**.
+
+## Features
+
+- **Hero** — Full-viewport photo, staggered entrance animations, CTA buttons
+- **Marquee** — Infinite scrolling tagline strip  
+- **About** — Overlapping image composition with stats
+- **Menu** — 5-tab interactive menu (Breakfast, Lunch, Dinner, Drinks, Desserts)
+- **Gallery** — Asymmetric editorial photo grid
+- **Hours** — Opening hours strip
+- **Booking** — Table reservation form with full validation + success state
+- **Map** — Google Maps embed
+- **Footer** — Full footer with nav links and socials
+- Mobile-perfect responsive layout
+- Sticky navbar with scroll transition + hamburger menu
+- Scroll-triggered fade-up reveal animations
+
+## Stack
+
+- [Next.js 16](https://nextjs.org/) (App Router)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [TypeScript](https://www.typescriptlang.org/)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000)
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npx vercel --prod
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Or push to GitHub and import at [vercel.com/new](https://vercel.com/new).
+
+## Customisation
+
+- **Menu data** → `data/menu.ts`
+- **Colours** → `app/globals.css` (CSS variables in `:root`)
+- **Images** → replace Unsplash URLs in each component
+- **Map** → replace the `src` in `components/MapEmbed.tsx` with your Google Maps embed URL
+- **Contact info** → `components/Booking.tsx` and `components/Footer.tsx`
